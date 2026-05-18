@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+    <html>
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>> my New Code In website</title>
+    </head>
+<body>
+    <p> <h1>Hello Welcome to my website </h1> <hr>
+        <h2>I am <strong>ARIYAN</strong> and this is my new website</H2> 
+        <h2>i am learning to code and i am loving it</H2>
+        <h3>i am learning html</H3>
+                <h4>i am a student and i am learning to code</h4>
+            <h4>you dont know anything about me</h4>
+            <h4>i love anime and manga manhwa</h4>
+            
+           <span>My Information</span> 
+            <table border="1">
+                <tr>
+                    <th>Name</th?>
+                        <th>Age</th>
+                        <th>City</th>
+                        <tr>
+                            <td>ARIYAN</td>
+                            <td>21</td>
+                            <td>Dhaka</td>
+                        </tr>
+                </tr>
+            </table>
+            <h3>This Is My Anime YouTube Channel</h3>
+<a href="https://www.youtube.com/channel/UC3D_Jos6d7f6lZ-oQv3bqJQ">YouTube</a>
+<h3>This Is My Anime Facebook Profile</h3>
+<a href="https://www.facebook.com/obikashi.uchihatake.02">Facebook</a>
+<h3>This is My Anime Instagram Profile </h3>
+<a href="https://www.instagram.com/obikashiuchihatake?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">Instagram</a> <br>
+<img src="/Users/mdlimonali/Desktop/Screenshot 1212.png" alt="Minecraft Image"> <br>
+<img src="https://share.google/24AQakQXe5nbBMOg5" alt="Anime image like "NARUTO 
+<ul>
+    <li>Anime</li>
+    <li>Manga</li>
+    <li>Manhwa</li> <br>
+</ul>
+<h3>Choose Your Favorite Anime</h3>
+<select name="Anime" id="Anime">
+    <option value="NARUTO">NARUTO</option>
+    <option value="ONE PIECE">ONE PIECE</option>
+    <option value="DEMON SLAYER">DEMON SLAYER</option>
+    <option value="BLEACH">BLEACH</option>
+    <option value="DRAGON BALL">DRAGON BALL</option>
+</select>
+<h3>Your Information</h3>
+<form action="">
+    <input type="button" value="Sign In"> <br> <br>
+    <label for="name">Name:</label>
+    <input id="name" type="text" placeholder="Enter Your Name"> <br> <br>
+    <label for="email">Email:</label> 
+    <input id="email" name="email" placeholder="Enter Your Email"> <br> <br>
+    <label for="password">Password:</label>
+    <input id="password" type="password" placeholder="Enter Your Password">
+    <input type="submit" value="Submit"> <br> <br>
+</form>
+<from action="">
+    <input type="button" value ="Sign Up"> <br> <br>
+    <input type="checkbox">
+    <input type="color">
+        <input type="date">
+        <input type="datetime-local">
+        <input type="email">
+        <input type="file">
+        <input type="hidden">
+        <input type="image">
+        <input type="month">
+        <input type="number">
+        <input type="password">
+        <input type="radio">
+        <input type="range">
+        <input type="reset">
+        <input type="search">
+        <input type="submit">
+        <input type="tel">
+        <input type="text">
+        <input type="time">
+        <input Type="url">
+        <input type="week"> <br> <br>
+</from>
+
+<textarea name="" id=""></textarea> <br> 
+<button>Send</button>
+
+<h3> Naruto Anime</h3> 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/oMK_9n1j5qo?si=8ISviM1HPe9PhXXY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<h3>Lookism Video </h3> 
+<iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F903344632553542%2F&show_text=false&width=267&t=0" width="267" height="476" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+
+<h3>kakashi photo</h3>
+<iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fobikashi.uchihatake.02%2Fposts%2F1466223942177158%3A3860753054223497&show_text=true&width=500" width="500" height="534" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+<h3>OBIKASHI</h3>
+<iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fobikashi.uchihatake.02%2Fposts%2Fpfbid0mazTNnnUgo6p8JmKHPWoCZLbu3B85EZNVgjHY3wziFDq3PxgAdXbdTE9q2jpP98zl&show_text=true&width=500" width="500" height="628" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+
+    
+        </p>
+</body>
+    </html>
+</DOcTYPE>
